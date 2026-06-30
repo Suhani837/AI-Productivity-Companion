@@ -1,0 +1,6 @@
+{
+  "name": "ManageME AI",
+  "description": "A full-stack AI-powered productivity companion to help users plan, prioritize, and complete tasks before deadlines are missed.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
